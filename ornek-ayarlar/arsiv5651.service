@@ -1,0 +1,13 @@
+# /etc/systemd/system/arsiv5651.service
+# Dunun Wazuh arsivinden 5651 dosyasini uretir ve damgalar.
+[Unit]
+Description=arsiv5651 gunluk 5651 arsivi
+After=network-online.target
+
+[Service]
+Type=oneshot
+# /mnt/nas5651: NAS'in baglandigi dizin (ornek)
+ExecStart=/usr/local/bin/arsiv5651 isle --dun \
+  /var/ossec/logs/archives/archives.json \
+  --cikti /mnt/nas5651 \
+  --tsa-config /etc/arsiv5651/tsa/tsa.cnf

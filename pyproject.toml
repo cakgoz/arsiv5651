@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arsiv5651"
+version = "0.1.0"
+description = "DHCP kayitlarindan 5651 icin gunluk, RFC 3161 zaman damgali ic IP dagitim arsivi (Wazuh uyumlu)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "cakgoz" }]
+keywords = ["5651", "wazuh", "dhcp", "rfc3161", "timestamp", "log", "turkey"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: System :: Logging",
+  "Topic :: System :: Networking :: Monitoring",
+]
+
+[project.urls]
+Homepage = "https://github.com/cakgoz/arsiv5651"
+
+[project.scripts]
+arsiv5651 = "arsiv5651.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

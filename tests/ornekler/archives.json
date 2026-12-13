@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-15T09:00:05.120+0300","agent":{"id":"001","name":"dhcp-srv"},"location":"C:\\Windows\\System32\\dhcp\\DhcpSrvLog-Sal.log","full_log":"10,12/15/26,09:00:04,Assign,192.0.2.20,printer-03.example.test,02-00-00-00-00-14,,555,0,,,,,,,,,0"}
+{"timestamp":"2026-12-15T09:01:00.000+0300","agent":{"id":"000","name":"wazuh"},"location":"198.51.100.1","full_log":"Dec 15 09:00:59 fw01 1,2026/12/15 09:00:59,012345678901,SYSTEM,dhcp,0,2026/12/15 09:00:59,,lease-start,,0,0,general,informational,\"DHCP lease started ip 198.51.100.50 --> mac 02:00:00:00:00:32 - hostname phone-04, interface ethernet1/2\",1,0x0,0,0,0,0,,fw01"}
+{"timestamp":"2026-12-15T09:02:00.000+0300","agent":{"id":"002","name":"linux"},"location":"/var/log/syslog","full_log":"Dec 15 09:01:58 dhcp1 dhcpd[812]: DHCPACK on 203.0.113.7 to 02:00:00:00:00:07 (tv-05) via eth0"}
+{"timestamp":"2026-12-15T09:03:00.000+0300","agent":{"id":"003","name":"ap"},"location":"/var/log/syslog","full_log":"Dec 15 09:02:30 ap1 dnsmasq-dhcp[455]: 1234 DHCPACK(br0) 203.0.113.8 02:00:00:00:00:08 tablet-06"}
+{"timestamp":"2026-12-15T09:04:00.000+0300","agent":{"id":"004","name":"web"},"location":"/var/log/nginx/access.log","full_log":"203.0.113.99 - - [15/Dec/2026:09:03:59 +0300] \"GET / HTTP/1.1\" 200 612"}
+not json at all

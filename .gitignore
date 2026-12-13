@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+# Gercek arsiv ve anahtarlar asla depoya girmez
+arsiv/
+*.key
+tsa.cnf

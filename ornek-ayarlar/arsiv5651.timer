@@ -1,0 +1,11 @@
+# /etc/systemd/system/arsiv5651.timer
+# Wazuh gece yarisi archives.json dosyasini dondurmeden once calisir.
+[Unit]
+Description=arsiv5651 her gece
+
+[Timer]
+OnCalendar=*-*-* 23:59:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

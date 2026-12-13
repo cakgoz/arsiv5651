@@ -1,0 +1,10 @@
+		Microsoft DHCP Service Activity Log
+
+
+ID,Date,Time,Description,IP Address,Host Name,MAC Address,User Name, TransactionID, QResult,Probationtime, CorrelationID,Dhcid,VendorClass(Hex),VendorClass(ASCII),UserClass(Hex),UserClass(ASCII),RelayAgentInformation,DnsRegError.
+00,12/14/26,00:00:01,Started,,,,,0,6,,,,,,,,,0
+10,12/14/26,08:15:02,Assign,192.0.2.10,pc-01.example.test,020000000001,,123456,0,,,,,,,,,0
+11,12/14/26,12:15:02,Renew,192.0.2.10,pc-01.example.test,020000000001,,123457,0,,,,,,,,,0
+12,12/14/26,17:30:44,Release,192.0.2.10,pc-01.example.test,020000000001,,123458,0,,,,,,,,,0
+10,12/14/26,23:59:59,Assign,192.0.2.11,laptop-02.example.test,02000000000A,,123459,0,,,,,,,,,0
+30,12/14/26,08:15:03,DNS Update Request,192.0.2.10,pc-01.example.test,,,0,6,,,,,,,,,0
